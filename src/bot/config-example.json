@@ -1,0 +1,10 @@
+{
+    "token" : "DISCORD_TOKEN",
+    "appID" : "1184677463998079118",
+    "guildID" : "1321226664738291774", 
+    "db_user" : "DB_USER",
+    "db_pass" : "DB_PASSWORD",
+    "db_host" : "DB_HOST",
+    "db_db"   : "DB_DB",
+    "db_port" : 5432
+}
